@@ -1,0 +1,10 @@
+{
+  "name": "vision",
+  "private": true,
+  "scripts": {
+    "dev": "cd extension && npm run dev",
+    "build": "cd extension && npm run build",
+    "serve": "node native-host/host.js",
+    "test": "cd native-host && npm test"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "vision-native-host",
+  "private": true,
+  "scripts": {
+    "test": "node test.js"
+  }
+}
